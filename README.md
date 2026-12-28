@@ -4,4 +4,4 @@
 
 Je pars d'un besoin ou d'une envie, je cherche une solution, puis je choisis la technique pour la fabriquer. Ici, je partage certains de mes projets.
 
-[jurafab.ch](https://jurafab.ch) · Instagram [@jurafab.ch](https://instagram.com/jurafab.ch)
+<a href="https://jurafab.ch"><picture><source media="(prefers-color-scheme: dark)" srcset="bouton-site-sombre.png"><img src="bouton-site.png" alt="jurafab.ch" width="150" height="44"></picture></a>&nbsp;&nbsp;<a href="https://instagram.com/jurafab.ch"><picture><source media="(prefers-color-scheme: dark)" srcset="bouton-instagram-sombre.png"><img src="bouton-instagram.png" alt="Instagram @jurafab.ch" width="150" height="44"></picture></a>
